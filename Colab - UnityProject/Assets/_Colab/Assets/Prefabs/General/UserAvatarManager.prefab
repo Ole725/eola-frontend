@@ -1,0 +1,408 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &139710463827375852
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4967426573435457259}
+  - component: {fileID: 7406394546830058554}
+  m_Layer: 0
+  m_Name: UserAvatarManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4967426573435457259
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 139710463827375852}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7406394546830058554
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 139710463827375852}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2efe88501f670b4099edb094f9f3086, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  urlConfig:
+    language: 2
+    clearCache: 0
+    quickStart: 0
+    gender: 0
+    bodyType: 1
+  femaleAnimatorController: {fileID: 9100000, guid: abd261eb1da1d6e4bbc7329f7db8561d, type: 2}
+  femaleAvatarDefintion: {fileID: 9000000, guid: 240f073ee00bde84381c5f493ab6bad5, type: 3}
+  maleAnimatorController: {fileID: 9100000, guid: 29be5854a99306545ba56438600154fe, type: 2}
+  maleAvatarDefintion: {fileID: 9000000, guid: 34472f9b3d1c5c342b2b334e33f0d463, type: 3}
+  MalePresets:
+  - ReadyPlayerMeURL: https://models.readyplayer.me/650185be46ad17f8b7324576.glb
+    AvatarPrefab: {fileID: 4363641640195907633, guid: 97709d6b668d5d84aa0f62335d9f89c4, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: d73050245e4d45e49a8c77279d70bd23, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 1
+      SkinTone: '#b16e53'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/6501899be4ea85b9fdf7170d.glb
+    AvatarPrefab: {fileID: 8009265667903913217, guid: b2786bc371c61054b9a87fa3a20c6bd5, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: c2026fee3b1b0f2428bb9ed129774e8c, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 1
+      SkinTone: '#edcdb6'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/650189bee4ea85b9fdf71728.glb
+    AvatarPrefab: {fileID: 7927343874670235774, guid: e58a2e02f9e85d840b209c65fa8a09d7, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: ea68f517183ab97409acea06d18e2075, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 1
+      SkinTone: '#c87448'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/650189eb613d0186993449eb.glb
+    AvatarPrefab: {fileID: 9112822136501071303, guid: d9a53853ecee6b94ab0a3bf01e5932db, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: c30a4f802377a9e4a87ec2344646893e, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 1
+      SkinTone: '#b78270'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/65018e82613d018699345074.glb
+    AvatarPrefab: {fileID: 2120072705239292566, guid: f59f813fc8ef35c4fb91b90c11ce3a51, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: 7fdd26fbbd3e63d4c9e40c2c2c634c16, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 1
+      SkinTone: '#bb8e7c'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/65018f0046ad17f8b73251d4.glb
+    AvatarPrefab: {fileID: 4405504932478028904, guid: d290e4c685e92a344b3a32ececfb6e6c, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: 8b32d4542f16ecd43b8e2b0bcfc67bca, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 1
+      SkinTone: '#c49a84'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/65018f4d613d018699345183.glb
+    AvatarPrefab: {fileID: 368310614457835070, guid: fb0444274e763314ca1a19eef3cf37d0, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: 78ab5195968bf0a40928040e1f752c9e, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 1
+      SkinTone: '#c4a294'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/65019037e4ea85b9fdf71fdd.glb
+    AvatarPrefab: {fileID: 6977800037037924245, guid: 57a7afe19ebea784c934be97278765cf, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: 3af2f6a6763048348a8f1ed11be73a0f, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 1
+      SkinTone: '#d89c82'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/65019060e4ea85b9fdf7200e.glb
+    AvatarPrefab: {fileID: 4263816594145755674, guid: 84e991bc1d77a91438ad9f0ab19ef17e, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: c27ee8f031d129f47bc21cd0126c5fe2, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 1
+      SkinTone: '#dca18b'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/65019092613d0186993452df.glb
+    AvatarPrefab: {fileID: 5575589441729424532, guid: a81993a36d941f046a94a1b150a0eaf7, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: 19fe8ba8089cab6438099b12b91be094, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 1
+      SkinTone: '#824a3a'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/650190ca613d01869934532c.glb
+    AvatarPrefab: {fileID: 6291355503976261679, guid: dce02677066ed5d44a00e9967db92665, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: 1f2cc545e06713a48987651280043fb0, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 1
+      SkinTone: '#edcdb6'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/6501913a46ad17f8b7325441.glb
+    AvatarPrefab: {fileID: 1625619366779807189, guid: ee13a6fde427a354a9242bccec4735b8, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: d94fdaac8f92df44f928568ffb726279, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 1
+      SkinTone: '#a88386'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/637368fb777dc969696fcbce.glb
+    AvatarPrefab: {fileID: 7751153204942562430, guid: 88d10cfaec1d8fe42b82bf4ae58add15, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: ed1a2ee44b9203845bdb2d3fae85b302, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 1
+      SkinTone: '#ffd1bb'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/6501a66e613d0186993476c3.glb
+    AvatarPrefab: {fileID: 3916796290870272398, guid: 40a2d039a3d6e104991524947080adf5, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: ed1704638a6292042a7b0c136b1f2a63, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 1
+      SkinTone: '#b16e53'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/6501a6cce4ea85b9fdf7445f.glb
+    AvatarPrefab: {fileID: 7958659377525202015, guid: 3c0b9a3f23fa65c41b5fb43c7d75ffb2, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: 3c65d55b14df0104484fc968b3cd2caa, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 1
+      SkinTone: '#bb8e7c'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/6501a9de613d018699347f14.glb
+    AvatarPrefab: {fileID: 3641487513022818574, guid: be7b654750eee0345869f5c5df45703e, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: dd8ed97095bca71428411c3143250f8f, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 1
+      SkinTone: '#b78270'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/6501aa2d46ad17f8b7327ffa.glb
+    AvatarPrefab: {fileID: 251161562662506625, guid: 739bae0f8cb54cc4798a4f656167e8d8, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: a04b2c375fa578a4d8805e2e8f6d0a66, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 1
+      SkinTone: '#c49a84'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/6501b0d8e4ea85b9fdf75951.glb
+    AvatarPrefab: {fileID: 6833308530666378488, guid: beb76f2f2849ac24c945d734dc978421, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: 008285d4a7fb41846bf771a9c4068037, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 1
+      SkinTone: '#f4d2c4'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/6501b16d613d018699348e31.glb
+    AvatarPrefab: {fileID: 6755145261550451959, guid: fea3fbdffe32fa0409310900124b1b82, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: e82ba22e6e9f6de4c9da0670ad8ccc9a, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 1
+      SkinTone: '#b16e53'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/6501b1aae4ea85b9fdf75aea.glb
+    AvatarPrefab: {fileID: 7316923233480775054, guid: 79a430680bb2186428c328aedfdeda5b, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: a1e4e4d2d46c3214fbdff5262ae2c7b7, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 1
+      SkinTone: '#c49a84'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/6501b200e4ea85b9fdf75bcc.glb
+    AvatarPrefab: {fileID: 960062889374666242, guid: fc3f4b10aa897294da1781fe2db08749, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: 3d307a092c1795c4aac8c58e6d8bda4e, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 1
+      SkinTone: '#c4a294'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/6501b25846ad17f8b7328ffe.glb
+    AvatarPrefab: {fileID: 6605421136543380705, guid: 761c938a7eaa9c84780ac427a0d34c18, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: 4052288d850735c4299b52d84318c530, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 1
+      SkinTone: '#d89c82'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/6501b2b7613d018699349138.glb
+    AvatarPrefab: {fileID: 3078272654460992474, guid: a78e1b60c272baa41abcbcf780afeb13, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: c609352537c1646469c52b39a33c52c4, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 1
+      SkinTone: '#c49a84'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/6501b36de4ea85b9fdf75f1c.glb
+    AvatarPrefab: {fileID: 5038225218559908875, guid: d0e5447b87824d8498b3510aec69a811, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: 0c964f38b5154ed41a70c3895b400c94, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 1
+      SkinTone: '#dca18b'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/6501b3f6e4ea85b9fdf7605c.glb
+    AvatarPrefab: {fileID: 5950563132417489835, guid: dc51587b7dd30fb498be24e5c50a1fa0, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: bada3403410e7434185966948f909e08, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 1
+      SkinTone: '#dca18b'
+  FemalePresets:
+  - ReadyPlayerMeURL: https://models.readyplayer.me/65019466613d01869934577c.glb
+    AvatarPrefab: {fileID: 722364793913950369, guid: 8a32387cca360cb40a8f5d550f6519b3, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: 67f07e0a1b3b83044b4cc521e67da163, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 2
+      SkinTone: '#cf927a'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/65019490e4ea85b9fdf724fb.glb
+    AvatarPrefab: {fileID: 4704403696906059951, guid: da6a7338c6b12894f9f1a025f44273fd, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: a04b6c3ce17db2346bc7f2999b47d75a, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 2
+      SkinTone: '#e79f71'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/650194e7e4ea85b9fdf7255e.glb
+    AvatarPrefab: {fileID: 2664866959720915518, guid: 39d1debea4afdf54c8f81dd50b5e0577, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: a8a021b6bbde4ec439289b8cc444a9de, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 2
+      SkinTone: '#f2c5b0'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/6501956ce4ea85b9fdf725ed.glb
+    AvatarPrefab: {fileID: 7778010457559893296, guid: c221723b47861584685c8e7cc4087aa6, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: 5512e376b22c1dd49b2027f8beb55733, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 2
+      SkinTone: '#d6a28d'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/6501959c613d018699345911.glb
+    AvatarPrefab: {fileID: 8269254006039408971, guid: 758027c1b9aac654bb91adb7b58c44e2, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: 3c5e709597e45c6458455679e0f3b912, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 2
+      SkinTone: '#e8b8a2'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/65019652e4ea85b9fdf72706.glb
+    AvatarPrefab: {fileID: 5016302783115938393, guid: 1504134bd00f72544a8ad7ebd4fee0f0, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: c2880e5d9814f9342a261dd4a1aad4be, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 2
+      SkinTone: '#eda484'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/65019737613d018699345bda.glb
+    AvatarPrefab: {fileID: 380750621058952853, guid: f702e72753ec7cb46ae7739075505d25, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: 789462a0fc1c2194aad0a2cbf109546f, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 2
+      SkinTone: '#e9ae8f'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/650197d7e4ea85b9fdf72a17.glb
+    AvatarPrefab: {fileID: 6507018102303905380, guid: 417d74b7f8022d44c800819edde31c45, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: c6dba1d36b1a4dd42816800899728795, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 2
+      SkinTone: '#e0a67f'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/6501995ee4ea85b9fdf72c85.glb
+    AvatarPrefab: {fileID: 3716625938429862830, guid: 57e3bcfab864eb344bff59af941e5113, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: 096e09d3d82bdc8418ed4edd7045cbca, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 2
+      SkinTone: '#e9b2a0'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/650199c746ad17f8b7326080.glb
+    AvatarPrefab: {fileID: 6901754038287950481, guid: 189090409af067d419d01511e310d8f9, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: a18fd50545717ec47bfbe7ed4964589a, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 2
+      SkinTone: '#ecac8d'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/65019a0ce4ea85b9fdf72d5b.glb
+    AvatarPrefab: {fileID: 4126735415013443493, guid: 7fd9a38832682514ca4edfd1fe88f298, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: 887d419e214905743a770bc34232850b, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 2
+      SkinTone: '#f2b587'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/65019a3a46ad17f8b7326116.glb
+    AvatarPrefab: {fileID: 2113627494997453978, guid: 4416bffb8efeb3749a95b3a045aec6fd, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: 68c07a2e9fe9e274e88bd448a4a7a97e, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 2
+      SkinTone: '#b87257'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/6373592e5adaf2912d11fae7.glb
+    AvatarPrefab: {fileID: 6805019319985179152, guid: 8cd212853ef8cd24b9c7e9e70d678c67, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: e44692c25742edb488df13ce8c63ca96, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 2
+      SkinTone: '#ffdac8'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/65019c39e4ea85b9fdf730dd.glb
+    AvatarPrefab: {fileID: 1555457258228269443, guid: a95b058e01be27640887dac04988ba08, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: a99d669fdd354f64290a4ea8e1a524b6, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 2
+      SkinTone: '#ffe2d0'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/65019cbce4ea85b9fdf73188.glb
+    AvatarPrefab: {fileID: 7315155333824354967, guid: f83f86cc81f859d4898805a4f4f58b53, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: d2e9c356e49e69743bf92dd1c3bdd9b5, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 2
+      SkinTone: '#e8b8a2'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/65019d4346ad17f8b73265c8.glb
+    AvatarPrefab: {fileID: 3299796211152640600, guid: 8ab1902d4e8fd1d45ab623accc98a4f2, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: bfcbe8f8f9d407848b960687766f2886, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 2
+      SkinTone: '#e9ae8f'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/65019dca613d01869934660b.glb
+    AvatarPrefab: {fileID: 6582056197108195690, guid: 5bb4b6ec88fce80458f1c6082e736ef4, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: 2373754f22290ff41ad36956b4d452ca, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 2
+      SkinTone: '#b87257'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/65019e05e4ea85b9fdf7332f.glb
+    AvatarPrefab: {fileID: 4281260131693542390, guid: 28776c6366eb3e84eba9ab90eb18cd19, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: 216d8e13783d18c47bdb77adf2115369, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 2
+      SkinTone: '#ffdac8'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/65019e4b46ad17f8b732671b.glb
+    AvatarPrefab: {fileID: 7567137889026920321, guid: 4446aaa40e167e24a8937f9ae7178ec0, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: 269a45ca4a864b040be9942adf110f10, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 2
+      SkinTone: '#e8b8a2'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/65019efc613d018699346788.glb
+    AvatarPrefab: {fileID: 7122392336206891894, guid: 789f93323bb1f41408eafc8f6e062abb, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: d58802479b3207f498a8e256fc7441ab, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 2
+      SkinTone: '#e79f71'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/6501a500613d01869934742f.glb
+    AvatarPrefab: {fileID: 404535741765747424, guid: 768c7159565246d41af03adfb38a575d, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: da302926f0f806549a58963c9b641c5e, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 2
+      SkinTone: '#e79f71'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/6501a54ce4ea85b9fdf74184.glb
+    AvatarPrefab: {fileID: 6917368287084733997, guid: befbb7b0e117113469c5949b3e1c5720, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: bc5eb7da1c44a1f45bb5490aac20771d, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 2
+      SkinTone: '#ffe2d0'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/6501a594613d01869934754d.glb
+    AvatarPrefab: {fileID: 3051215709039646291, guid: c0d2f48c50d3935429300e4e4bc6daf8, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: d6ccc4beb64d4a647bdeb23cda4e34a1, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 2
+      SkinTone: '#e9ae8f'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/6501a5f0613d0186993475fa.glb
+    AvatarPrefab: {fileID: 1036507575282809428, guid: 4e8071dc11d76884980ccf9fc05ef999, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: 1825c3d20bd3d224d995985daff23da2, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 2
+      SkinTone: '#f2b587'
+  - ReadyPlayerMeURL: https://models.readyplayer.me/6501a624613d018699347652.glb
+    AvatarPrefab: {fileID: 6299323821760722342, guid: 505907f07e3be4a42a01fc2e4eba6e0b, type: 3}
+    AvatarProfileImage: {fileID: 2800000, guid: e712cb35c19c9ef4b972e6e65079f59d, type: 3}
+    AvatarMetadata:
+      BodyType: 1
+      OutfitGender: 2
+      SkinTone: '#cf927a'
